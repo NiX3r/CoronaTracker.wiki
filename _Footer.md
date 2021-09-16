@@ -1,1 +1,5 @@
-<h2 style="text-algin: center">nCodes social sites</h2><br> <center><a href="https://github.com/nCodesDotEU"><img src="https://cdn-icons-png.flaticon.com/512/733/733609.png" width="40" height="40"></img></a></center>
+<h2>nCodes links</h2>
+<a href="https://github.com/nCodesDotEU"><img src="https://www.iconsdb.com/icons/preview/color/7900FF/website-optimization-2-xxl.png" width="32" height="32"></img></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/nCodesDotEU"><img src="https://www.iconsdb.com/icons/preview/color/7900FF/github-11-xxl.png" width="32" height="32"></img></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/nCodesDotEU"><img src="https://www.iconsdb.com/icons/preview/color/7900FF/linkedin-6-xxl.png" width="32" height="32"></img></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/nCodesDotEU"><img src="https://www.iconsdb.com/icons/preview/color/7900FF/discord-xxl.png" width="32" height="32"></img></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
