@@ -1,4 +1,3 @@
-## Login to the app
 Before program start main frame it shows you login frame. You have to login (if you do not have auto login)
 
 ### Sections of login frame
