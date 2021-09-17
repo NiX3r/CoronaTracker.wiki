@@ -1,5 +1,5 @@
 First sub frame shown to user. There're some basic informations.
-<br><img src="https://github.com/nCodesDotEU/CoronaTracker/blob/master/WikiPictures/home.png?raw=true" alt="home frame"><br>
+<br><img src="https://github.com/nCodesDotEU/CoronaTracker/blob/master/WikiPictures/home.png?raw=true" alt="home frame" width="50%" height="50%"><br>
 ### Date time
 On the left bottom is date time label. It's showing current time in your country.
 <br><img src="https://github.com/nCodesDotEU/CoronaTracker/blob/master/WikiPictures/home_dateTime.png?raw=true" alt="home frame"><br>
