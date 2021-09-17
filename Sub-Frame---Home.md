@@ -1,5 +1,5 @@
 First sub frame shown to user. There're some basic informations.
-
+<br><img src="insert" alt="home frame"><br>
 ### Date time
 On the left bottom is date time label. It's showing current time in your country.
 
