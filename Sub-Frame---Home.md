@@ -10,6 +10,7 @@ On the left top are covid-19 information from Czech republic downloaded from Res
 - Confirmed : number of confirmed citizens on shown date
 - Critical : number of critical state of ill citizens
 - Deaths : number of deaths on shown date
+
 <br><img src="https://github.com/nCodesDotEU/CoronaTracker/blob/master/WikiPictures/home_covidInfo.png?raw=true" alt="home frame"><br>
 
 ### App About
